@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <title>Tabela com Colspan</title>
+        <style>
+            table {
+                width: 600px;
+                border-collapse: collapse;
+            }
+            th, td {
+                border: 1px solid black;
+                padding: 8px;
+                text-align: left;
+            }
+            th {
+                background-color: #e0e0e0;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+
+    <h2>Mescla duas colunas</h2>
+    <p>Para fazer com que uma célula abranja mais de uma coluna, use o atributo colspan.</p>
+
+    <table>
+        <tr>
+            <th colspan="3">Times Bons</th>
+        </tr>
+        <tr>
+            <td>Barcelona</td>
+            <td>Corinthians</td>
+            <td>Flamengo</td>
+        </tr>
+        <tr>
+            <td>Manchester United</td>
+            <td>Chealsea</td>
+            <td>Bayer Leverkusen</td>
+        </tr>
+    </table>
+
+    </body>
+    </html>

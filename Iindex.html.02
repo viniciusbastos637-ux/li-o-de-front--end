@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Mescla duas linhas</title>
+    <style>
+        table {
+            width: 600px;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+        th {
+            background-color: #e0e0e0;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Mescla duas linhas</h2>
+<p>Para mesclar mais que uma linha, use o atributo rowspan.</p>
+
+<table>
+    <tr>
+        <th>Nome</th>
+        <td>Pedro</td>
+    </tr>
+    <tr>
+        <th rowspan="2">Telefone</th>
+        <td>(41)99555-1234</td>
+    </tr>
+    <tr>
+        <td>(41)98555-8745</td>
+    </tr>
+</table>
+
+</body>
+</html>
